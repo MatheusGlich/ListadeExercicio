@@ -1,1 +1,2 @@
-# ListadeExercicio
+# ListaGlich
+Exercicios de JS
